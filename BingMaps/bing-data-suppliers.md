@@ -4,6 +4,7 @@ description: Data supplier credits, source acknowledgments, and third-party noti
 ms.date: 12/07/2026
 ms.topic: reference
 author: ivanmiranda777
+ms.author: ivmirand
 ms.service: bing-maps
 ---
 
@@ -112,6 +113,10 @@ For the EMODnet bathymetry data product:
 
 > This data product was created by EMODnet (https://emodnet.ec.europa.eu/en/), and is owned by the EU and licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0) license](https://creativecommons.org/licenses/by/4.0/).
 
+## Current download locations
+
+The supplier notices below retain their original download addresses. For current access to the Saxony and Berlin terrain models, see [Saxony digital elevation model downloads](https://www.geodaten.sachsen.de/downloadbereich-digitale-hoehenmodelle-4851.html) and [Berlin digital terrain models](https://www.berlin.de/sen/stadt/stadtdaten/geoinformation/landesvermessung/geotopographie-atkis/dgm-digitale-gelaendemodelle/).
+
 ## Supplier credits and notices
 
 Source: INEGI, Directorio Estadístico Nacional de Unidades Económicas (DENUE) at https://batch.openaddresses.io/data on 2022-02-27
@@ -128,9 +133,9 @@ Data from Central Services & Policy matters and purchasing, State Office for Geo
 
 Data from Geoportal NRW. Data license Germany – attribution – Version 2.0: www.govdata.de/dl-de/by-2-0. Downloaded from https://open.nrw/dataset/0c6796e5-9eca-4ae6-8b32-1fcc5ae5c481.
 
-Data from State operation geobase information and measurement of Saxony (GEOSN). Data license Germany – attribution – Version 2.0: www.govdata.de/dl-de/by-2-0. Downloaded from https://www.geodaten.sachsen.de/batch-download-4582.html.
+Data from State operation geobase information and measurement of Saxony (GEOSN). Data license Germany – attribution – Version 2.0: www.govdata.de/dl-de/by-2-0. Downloaded from `https://www.geodaten.sachsen.de/batch-download-4582.html`.
 
-Data from Senate Department for Urban Development and Housing Department III -Geoinformation- Spatial data infrastructure. Data license Germany – attribution – Version 2.0: www.govdata.de/dl-de/by-2-0. Downloaded from https://fbinter.stadt-berlin.de/fb/berlin/service_intern.jsp?id=a_dgm@senstadt&type=FEED.
+Data from Senate Department for Urban Development and Housing Department III -Geoinformation- Spatial data infrastructure. Data license Germany – attribution – Version 2.0: www.govdata.de/dl-de/by-2-0. Downloaded from `https://fbinter.stadt-berlin.de/fb/berlin/service_intern.jsp?id=a_dgm@senstadt&type=FEED`.
 
 Data from State Office for Surveying and Geoinformation Saxony-Anhalt (LVermGeo). Data license Germany – attribution – Version 2.0: www.govdata.de/dl-de/by-2-0. Downloaded from https://www.lvermgeo.sachsen-anhalt.de/de/dgm_dom-lsa.html.
 
@@ -270,163 +275,163 @@ Contains public sector information licensed under the Open Government Licence v3
 
 Approval by the Director-General of the Geospatial Information Authority of Japan based on the Survey Act (use) R 2JHs 266
 
-![Instituto Nacional de Estadística y Geografía logo](media/data-suppliers/17868_en_1.png)
+![Instituto Nacional de Estadística y Geografía logo](media/data-suppliers/national-institute-statistics-geography-logo.png)
 
 INEGI - Instituto Nacional de Estadística y Geografía
 
-[http://www.inegi.org.mx/](http://go.microsoft.com/fwlink/?LinkId=507376)
+[http://www.inegi.org.mx/](https://go.microsoft.com/fwlink/?LinkId=507376)
 
 Applied Geographic Solutions, Inc., Cambria, CA. All rights reserved.
 
-[http://www.appliedgeographic.com](http://go.microsoft.com/fwlink/?LinkID=394997)
+[http://www.appliedgeographic.com](https://go.microsoft.com/fwlink/?LinkID=394997)
 
-![BEV Logo](media/data-suppliers/17833_en_1.png)
+![BEV Logo](media/data-suppliers/austrian-metrology-surveying-logo.png)
 
-[bev.gv.at](http://g.live.com/0HE_TRACKSTAR_ENUS9/148442??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=00180eb8432&TID=1461180990151&lid=)
+[bev.gv.at](https://g.live.com/0HE_TRACKSTAR_ENUS9/148442??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=00180eb8432&TID=1461180990151&lid=)
 
 Bundesamt für Eich- und Vermessungswesen. All rights reserved.
 
-![Indiana Orthophotography logo](media/data-suppliers/17834_en_1.png)
+![Indiana Orthophotography logo](media/data-suppliers/indiana-orthophotography-logo.png)
 
-[www.indianamap.org](http://g.live.com/0HE_TRACKSTAR_ENUS9/148322??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=00180eb8432&TID=1461180990151&lid=)
+[www.indianamap.org](https://g.live.com/0HE_TRACKSTAR_ENUS9/148322??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=00180eb8432&TID=1461180990151&lid=)
 
 © 2010 Indiana Orthophotography. All rights reserved.
 
-![TerraItaly logo](media/data-suppliers/17835_en_1.png)
+![TerraItaly logo](media/data-suppliers/terra-italy-logo.png)
 
-[terraitaly.it](http://go.microsoft.com/fwlink/?LinkId=614872)
+[terraitaly.it](https://go.microsoft.com/fwlink/?LinkId=614872)
 
 © 2010 TerraItaly. All rights reserved.
 
-![Eurosense logo](media/data-suppliers/17836_en_1.png)
+![Eurosense logo](media/data-suppliers/eurosense-logo.png)
 
-[eurosense.com](http://g.live.com/0HE_TRACKSTAR_ENUS9/148440??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=00180eb8432&TID=1461180990151&lid=)
+[eurosense.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148440??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=00180eb8432&TID=1461180990151&lid=)
 
 © Eurosense. All rights reserved.
 
-![GeoContent logo](media/data-suppliers/17837_en_1.png)
+![GeoContent logo](media/data-suppliers/geo-content-logo.png)
 
-[geocontent.de](http://g.live.com/0HE_TRACKSTAR_ENUS9/148324??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=00180eb8432&TID=1461180990151&lid=)
+[geocontent.de](https://g.live.com/0HE_TRACKSTAR_ENUS9/148324??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=00180eb8432&TID=1461180990151&lid=)
 
 © 2010 GeoContent. All rights reserved.
 
-[ign.fr](http://g.live.com/0HE_TRACKSTAR_ENUS9/148441??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=00180eb8432&TID=1461180990151&lid=)
+[ign.fr](https://g.live.com/0HE_TRACKSTAR_ENUS9/148441??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=00180eb8432&TID=1461180990151&lid=)
 
 Institut Geographique National. All rights reserved.
 
-![IGP logo](media/data-suppliers/17838_en_1.png)
+![IGP logo](media/data-suppliers/portugal-geographic-institute-logo.png)
 
-[igeo.pt](http://g.live.com/0HE_TRACKSTAR_ENUS9/148439??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[igeo.pt](https://g.live.com/0HE_TRACKSTAR_ENUS9/148439??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 © 2010 IGP. All rights reserved.
 
-![Intergraph logo](media/data-suppliers/17839_en_1.png)
+![Intergraph logo](media/data-suppliers/intergraph-logo.png)
 
-[Intergraph.com](http://g.live.com/0HE_TRACKSTAR_ENUS9/148325??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[Intergraph.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148325??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 © 2010 Intergraph. All rights reserved.
 
-![Intermap Logo](media/data-suppliers/17840_en_1.png)
+![Intermap Logo](media/data-suppliers/intermap-logo.png)
 
-[Intermap.com](http://g.live.com/0HE_TRACKSTAR_ENUS9/148326??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[Intermap.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148326??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 © 2010 Intermap. All rights reserved.
 
-![AND logo](media/data-suppliers/17841_en_1.png)
+![AND logo](media/data-suppliers/international-publishers-logo.png)
 
-[AND.com](http://g.live.com/0HE_TRACKSTAR_ENUS9/148327??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[AND.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148327??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 © 2010 AND International Publishers NV. All rights reserved.
 
-![Blom ASA logo](media/data-suppliers/17842_en_1.png)
+![Blom ASA logo](media/data-suppliers/blom-logo.png)
 
-[Blomasa.com](http://g.live.com/0HE_TRACKSTAR_ENUS9/148328??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[Blomasa.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148328??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
-![CIAT logo](media/data-suppliers/17843_en_1.png)
+![CIAT logo](media/data-suppliers/international-center-tropical-agriculture-logo.png)
 
-[CIAT.cgiar.com](http://g.live.com/0HE_TRACKSTAR_ENUS9/148329??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[CIAT.cgiar.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148329??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 © 2010 International Center for Tropical Agriculture. All rights reserved.
 
-![Earthstar Geographics logo](media/data-suppliers/17844_en_1.png)
+![Earthstar Geographics logo](media/data-suppliers/earthstar-geographics-logo.png)
 
-[Es-Geo.com](http://g.live.com/0HE_TRACKSTAR_ENUS9/148331??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[Es-Geo.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148331??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 © 2010 Earthstar Geographics LLC. All rights reserved.
 
 Geonames
 
-Bing Maps uses the Geonames geographical database as a component of its geocoding services. The geonames.org database contains over 8 million geographical names and consists of 6.5 million unique features. Geonames integrates geographical data such as names of places in various languages, elevation, population and other information from various sources. All lat/long coordinates are in WGS84 (World Geodetic System 1984). Geonames was founded by Marc Wick. Marc is a self-employed software engineer living in Switzerland. You can reach him at [marc@geonames.org](http://g.live.com/0HE_TRACKSTAR_ENUS9/148725??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+Bing Maps uses the Geonames geographical database as a component of its geocoding services. The geonames.org database contains over 8 million geographical names and consists of 6.5 million unique features. Geonames integrates geographical data such as names of places in various languages, elevation, population and other information from various sources. All lat/long coordinates are in WGS84 (World Geodetic System 1984). Geonames was founded by Marc Wick. Marc is a self-employed software engineer living in Switzerland. You can reach him at [marc@geonames.org](https://g.live.com/0HE_TRACKSTAR_ENUS9/148725??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
-![Collins Bartholomew logo](media/data-suppliers/17845_en_1.png)
+![Collins Bartholomew logo](media/data-suppliers/collins-bartholomew-logo.png)
 
-[Bartholomewmaps.com](http://g.live.com/0HE_TRACKSTAR_ENUS9/148869??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[Bartholomewmaps.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148869??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 © 2008 Collins BartholomewLtd.
 
 Leading independent geographical information supplier, Collins Bartholomew has been in the business of map production for over 170 years and has a worldwide reputation for the quality of its products and for innovation in cartography. Specializing in the provision of medium- and small-scale mapping of Great Britain through to the world, the Collins Bartholomew range of products are widely used in publishing, on the internet and within custom built solutions.
 
-![Ordnance Survey logo](media/data-suppliers/17869_en_1.png)
+![Ordnance Survey logo](media/data-suppliers/ordnance-survey-logo.png)
 
-[Ordnancesurvey.co.uk](http://g.live.com/0HE_TRACKSTAR_ENUS9/148870??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[Ordnancesurvey.co.uk](https://g.live.com/0HE_TRACKSTAR_ENUS9/148870??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 This product includes mapping data licensed from Ordnance Survey with the permission of the Controller of Her Majesty's Stationery Office. © Crown copyright and/or database right 2010. All rights reserved. Licence number 100025324.
 
 Ordnance Survey is Great Britain's national mapping agency, providing the most accurate and up-to-date geographic data, relied on by government, business and individuals. Every day, OS makes an average of 5,000 updates to its central database reflecting new buildings and other natural and man-made changes. From its definitive mapping data OS produces and markets a wide range of digital information and paper maps both directly and through partners.
 
-![Getmapping logo](media/data-suppliers/17847_en_1.png)
+![Getmapping logo](media/data-suppliers/getmapping-logo.png)
 
 Getmapping.com
 
-Getmapping PLC Virginia Villas, High Street Hartley Wintney Hampshire, England RG27 8NW Tel: +44 (0)870 7740174 email: [sales@getmapping.com](http://g.live.com/0HE_TRACKSTAR_ENUS9/148343??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+Getmapping PLC Virginia Villas, High Street Hartley Wintney Hampshire, England RG27 8NW Tel: +44 (0)870 7740174 email: [sales@getmapping.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148343??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
-![Harris Logo](media/data-suppliers/17848_en_1.png)
+![Harris Logo](media/data-suppliers/harris-logo.png)
 
-[Harris.com](http://g.live.com/0HE_TRACKSTAR_ENUS9/148334??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[Harris.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148334??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 © 2010 Harris Corporation. All rights reserved.
 
-![MapData Services Pty LTD](media/data-suppliers/4000837_en_2.png)
+![MapData Services Pty LTD](media/data-suppliers/map-data-services-logo.png)
 
 © Copyright 2016 by MapData Services Pty. LTD.
 
-![NASA Logo](media/data-suppliers/17850_en_1.png)
+![NASA Logo](media/data-suppliers/national-aeronautics-space-administration-logo.png)
 
-[EarthObservatory.nasa.gov](http://g.live.com/0HE_TRACKSTAR_ENUS9/148336??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[EarthObservatory.nasa.gov](https://g.live.com/0HE_TRACKSTAR_ENUS9/148336??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 Blue Marble Next Generation courtesy of the NASA Earth Observatory Team.
 
-Everyone knows that NASA studies space; fewer people know that NASA also studies Earth. In celebration of the deployment of its Earth Observing System, NASA is pleased to share the newest in its series of stunning Earth images, affectionately named the "Blue Marble" with Bing Maps. This new Earth imagery enhances the Blue Marble legacy by providing a detailed look at an entire year in the life of our planet. In sharing these Blue Marble images, NASA hopes the public will join with the agency in its continuing exploration of our world from the unique perspective of space. To learn more about the development of NASA's imagery of the Earth as a whole, read the History of the Blue Marble on the [Earth Observatory](http://g.live.com/0HE_TRACKSTAR_ENUS9/148346??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=) website.
+Everyone knows that NASA studies space; fewer people know that NASA also studies Earth. In celebration of the deployment of its Earth Observing System, NASA is pleased to share the newest in its series of stunning Earth images, affectionately named the "Blue Marble" with Bing Maps. This new Earth imagery enhances the Blue Marble legacy by providing a detailed look at an entire year in the life of our planet. In sharing these Blue Marble images, NASA hopes the public will join with the agency in its continuing exploration of our world from the unique perspective of space. To learn more about the development of NASA's imagery of the Earth as a whole, read the History of the Blue Marble on the [Earth Observatory](https://g.live.com/0HE_TRACKSTAR_ENUS9/148346??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=) website.
 
-![Pictometry logo](media/data-suppliers/17852_en_1.png)
+![Pictometry logo](media/data-suppliers/pictometry-logo.png)
 
-[Pictometry.com](http://g.live.com/0HE_TRACKSTAR_ENUS9/148338??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[Pictometry.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148338??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 © 2010 Pictometry International Corporation. All rights reserved.
 
-Additional information about Pictometry and how to purchase images can be found at the [Pictometry](http://g.live.com/0HE_TRACKSTAR_ENUS9/148348??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=) website.
+Additional information about Pictometry and how to purchase images can be found at the [Pictometry](https://g.live.com/0HE_TRACKSTAR_ENUS9/148348??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=) website.
 
-![SK Planet logo](media/data-suppliers/17853_en_1.png)
+![SK Planet logo](media/data-suppliers/planet-logo.png)
 
-[SKPlanet.com](http://go.microsoft.com/fwlink/?LinkId=532663)
+[SKPlanet.com](https://go.microsoft.com/fwlink/?LinkId=532663)
 
 © 2015 SK Planet.
 
-![TomTom logo](media/data-suppliers/17854_en_1.png)
+![TomTom logo](media/data-suppliers/tomtom-logo.png)
 
-[TomTom.com](http://go.microsoft.com/fwlink/?LinkId=614873)
+[TomTom.com](https://go.microsoft.com/fwlink/?LinkId=614873)
 
 © TomTom International BV. All rights reserved.
 
-![Traffic.com logo](media/data-suppliers/17855_en_1.png)
+![Traffic.com logo](media/data-suppliers/traffic-logo.png)
 
-[Traffic.com](http://g.live.com/0HE_TRACKSTAR_ENUS9/148340??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[Traffic.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148340??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 © 2010 Traffic.com, Inc. All rights reserved.
 
-![USGS Logo](media/data-suppliers/17856_en_1.png)
+![USGS Logo](media/data-suppliers/united-states-geological-survey-logo.png)
 
-[usgs.gov](http://g.live.com/0HE_TRACKSTAR_ENUS9/148341??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[usgs.gov](https://g.live.com/0HE_TRACKSTAR_ENUS9/148341??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 The U.S. Geological Survey (USGS) provides Bing Maps with high resolution ortho-imagery of the United States. Bing Maps hosts two USGS imagery products, Urban Area and Digital Ortho Quadrangle (DOQ), which have been stitched into a seamless mosaic.
 
@@ -434,11 +439,11 @@ The Urban Area data is high-resolution 1 foot to 2 foot per pixel natural color 
 
 The DOQ data is high-resolution 1 meter per pixel grayscale imagery (black and white) that covers 96 percent of the conterminous United States (48 states not including Alaska and Hawaii).
 
-Both Urban Area and DOQ data-sets are available for printing and downloading at the [USGS Seamless Data Distribution System](http://g.live.com/0HE_TRACKSTAR_ENUS9/118023??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=) website.
+Both Urban Area and DOQ data-sets are available for printing and downloading at the [USGS Seamless Data Distribution System](https://g.live.com/0HE_TRACKSTAR_ENUS9/118023??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=) website.
 
-![ZENRIN logo](media/data-suppliers/17858_en_1.png)
+![ZENRIN logo](media/data-suppliers/zenrin-logo.png)
 
-[http://www.zenrin.co.jp/](http://g.live.com/0HE_TRACKSTAR_ENUS9/148590??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[http://www.zenrin.co.jp/](https://g.live.com/0HE_TRACKSTAR_ENUS9/148590??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 © 2020 ZENRIN
 
@@ -446,53 +451,53 @@ Copyright © ZENRIN CO., LTD. 2020 All Rights Reserved. Founded in 1948, ZENRIN 
 
 This map is based on the Digital Topographic Map 25000 published by Geospatial Information Authority of Japan (Approval Number R 2JHs 293-B38).
 
-![DigitalGlobe logo](media/data-suppliers/17859_en_1.png)
+![DigitalGlobe logo](media/data-suppliers/digital-globe-logo.png)
 
-[http://www.digitalglobe.com/](http://g.live.com/0HE_TRACKSTAR_ENUS9/148633??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[http://www.digitalglobe.com/](https://g.live.com/0HE_TRACKSTAR_ENUS9/148633??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 © 2010 DigitalGlobe.
 
-![GeoBC logo](media/data-suppliers/17860_en_1.png)
+![GeoBC logo](media/data-suppliers/british-columbia-geographic-information-logo.png)
 
-[www.geobc.gov.bc.ca](http://g.live.com/0HE_TRACKSTAR_ENUS9/148750??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[www.geobc.gov.bc.ca](https://g.live.com/0HE_TRACKSTAR_ENUS9/148750??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 © 2010 Province of British Columbia.
 
-![AutoNavi logo](media/data-suppliers/17861_en_1.png)
+![AutoNavi logo](media/data-suppliers/auto-navigation-logo.png)
 
-[AutoNavi.com](http://g.live.com/0HE_TRACKSTAR_ENUS9/148871??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[AutoNavi.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148871??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 © 2010 AutoNavi. All rights reserved.
 
-![Wolfram Alpha logo](media/data-suppliers/17862_en_1.png)
+![Wolfram Alpha logo](media/data-suppliers/wolfram-alpha-logo.png)
 
 Data and other results provided by Wolfram Alpha.
 
-Portions of the data, graphics, and other results (the "Results") within the Service are supplied by Wolfram Alpha LLC through its computational knowledge engine at [http://www.wolframalpha.com](http://g.live.com/0HE_TRACKSTAR_ENUS9/148884??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=) ("Wolfram Alpha").
+Portions of the data, graphics, and other results (the "Results") within the Service are supplied by Wolfram Alpha LLC through its computational knowledge engine at [http://www.wolframalpha.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148884??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=) ("Wolfram Alpha").
 
 The Results include various copyrighted images, plots, tables and other graphics that you are permitted to use solely for non-commercial purposes and with appropriate attribution to Wolfram Alpha. These Results should not be considered as a certified or definitive source of information that can be relied on for legal, financial, medical, life-safety, or any other critical purposes. The Results are provided "as is", and for information purposes only. Wolfram Alpha does not offer any warranty whatsoever with regard to the Results, and you agree to accept all risk for any use or reliance upon the Results.
 
 Wolfram Alpha and Computational Knowledge Engine are trademarks of Wolfram Alpha, LCC.
 
-![Aerials Express logo](media/data-suppliers/17863_en_1.png)
+![Aerials Express logo](media/data-suppliers/aerials-express-logo.png)
 
-[http://www.aerials-express.com](http://g.live.com/0HE_TRACKSTAR_ENUS9/148886??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[http://www.aerials-express.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148886??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 © 2010 Aerials Express. All rights reserved.
 
-![Urban Mapping logo](media/data-suppliers/17865_en_1.png)
+![Urban Mapping logo](media/data-suppliers/urban-mapping-logo.png)
 
-[http://www.urbanmapping.com/](http://g.live.com/0HE_TRACKSTAR_ENUS9/148898??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+[http://www.urbanmapping.com/](https://g.live.com/0HE_TRACKSTAR_ENUS9/148898??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
 
 © 2010 Urban Mapping. All rights reserved.
 
-![Infogroup logo](media/data-suppliers/17866_en_1.png)
+![Infogroup logo](media/data-suppliers/information-group-logo.png)
 
 [http://www.infogroup.com/](http://www.infogroup.com/)
 
 © 2013 Infogroup. All rights reserved.
 
-![Indiacom logo](media/data-suppliers/17867_en_1.png)
+![Indiacom logo](media/data-suppliers/india-business-directory-logo.png)
 
 [http://www.indiacom.com](http://www.indiacom.com/)
 
