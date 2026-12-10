@@ -3,7 +3,7 @@ title: Bing and Microsoft News data suppliers
 description: Data supplier credits, source acknowledgments, and third-party notices for Bing Maps and Microsoft News.
 ms.date: 12/07/2026
 ms.topic: reference
-author: ivmirand_microsoft
+author: ivanmiranda777
 ms.service: bing-maps
 ---
 
