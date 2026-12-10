@@ -23,7 +23,7 @@ Bing Maps uses elevation and bathymetry data from the suppliers listed below. Da
 | Belgium, Flemish Coast | [Agency for Maritime Services and Coast](https://www.agentschapmdk.be/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Europe | [EMODnet Bathymetry Consortium](https://emodnet.ec.europa.eu/en/bathymetry) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); [EMODnet terms and acknowledgments](https://emodnet.ec.europa.eu/en/terms-use-emodnet-online-services-data-and-data-products) |
 | Faroe Islands | Data from the Faroese Environment Agency, Umhvørvisstovan | [Føroyakort terms and conditions](https://www.foroyakort.fo/um-foeroyakort/terms-and-conditions-in-english) |
-| United Kingdom | [UK Hydrographic Office (Admiralty)](https://www.gov.uk/government/organisations/uk-hydrographic-office) | Bathymetry Data Licence v1.0. Not for navigation. |
+| United Kingdom | [UK Hydrographic Office (Admiralty)](https://www.gov.uk/government/organisations/uk-hydrographic-office). Contains United Kingdom Hydrographic Office data © Crown copyright and database right. | [Bathymetry Data Licence v1.0](https://seabed.admiralty.co.uk/assets/TERMS%20OF%20USE%20Seabed%20Mapping%20Data.pdf). Not for navigation. |
 | Bonaire, Saba, and St. Eustatius | [Beeldmateriaal Nederland](https://www.beeldmateriaal.nl/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Ecuador, Galapagos Islands, Sierra Negra Volcano | [Lamont-Doherty Earth Observatory](https://lamont.columbia.edu/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Greece, Mediterranean | [Hellenic Centre for Marine Research, Institute of Oceanography (HCMR/IO)](https://www.hcmr.gr/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -98,7 +98,7 @@ Bing Maps uses elevation and bathymetry data from the suppliers listed below. Da
 | Brazil, City of Vitória | [Prefeitura Municipal de Vitória - Subsecretaria de Tecnologia da Informação](https://www.vitoria.es.gov.br/) | [Federal Law 12527/2011](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm) |
 | Scotland, Orkney Islands | Scottish Government - GI-SAT (Geographic Information Science and Analysis Team). Crown copyright Orkney Islands Council © Crown copyright and database right (2023). | [Provider information](https://spatialdata.gov.scot/) |
 | Poland | [Head Office of Geodesy and Cartography](https://www.geoportal.gov.pl/) | [Geoportal terms and conditions](https://www.geoportal.gov.pl/) |
-| Sweden, South Swedish Coast | [Geological Survey of Sweden](https://www.sgu.se/) | Provider-specific terms |
+| Sweden, South Swedish Coast | [Geological Survey of Sweden](https://www.sgu.se/) | [Open Data Commons Attribution License (ODC-By) 1.0](https://opendatacommons.org/licenses/by/1-0/) |
 | Andorra | Cartographic data provided by the Ministry of Territory and Urban Planning, Government of Andorra. | [Àrea de Cartografia - Govern d'Andorra](https://www.cartografia.ad/) |
 | France, nationwide and international | [Hydrographic and Oceanographic Service of the Navy (Shom)](https://www.shom.fr/) | [Open Licence (Etalab)](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) |
 | Japan | [GSI - Geospatial Information Authority of Japan](https://www.gsi.go.jp/) | [Public Data License 1.0](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0) |
@@ -107,7 +107,7 @@ Bing Maps uses elevation and bathymetry data from the suppliers listed below. Da
 | Dutch Caribbean Islands | [Ministerie van Defensie, Koninklijke Marine, Dienst der Hydrografie](https://www.defensie.nl/defensieonderdelen/koninklijke-marine/eenheden/dienst-der-hydrografie) | [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/) |
 | Israel, Mediterranean | [Ministry of Energy and Infrastructure](https://www.gov.il/en/departments/ministry_of_energy_and_infrastructure) | Provider-specific terms |
 | Iceland, Atlantic Ocean | [Marine Research Institute (Hafrannsóknastofnun)](https://www.hafogvatn.is/). Multibeam data or maps obtained from this website may be published provided their source is acknowledged. | Provider-specific terms |
-| Argentina | [National Geographic Institute of Argentina](https://www.ign.gob.ar/) | Provider-specific terms |
+| Argentina | Source: [National Geographic Institute of the Argentine Republic](https://www.ign.gob.ar/). | Attribution required. The information must be shared freely and without charge. Commercial use is permitted only for derivative works that use the information as input to generate a new product. IGN is not responsible for the consequences of using the downloaded information. |
 
 For the EMODnet bathymetry data product:
 
