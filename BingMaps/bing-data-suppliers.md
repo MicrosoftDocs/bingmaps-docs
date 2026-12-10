@@ -117,6 +117,8 @@ For the EMODnet bathymetry data product:
 
 The supplier notices below retain their original download addresses. For current access to the Saxony and Berlin terrain models, see [Saxony digital elevation model downloads](https://www.geodaten.sachsen.de/downloadbereich-digitale-hoehenmodelle-4851.html) and [Berlin digital terrain models](https://www.berlin.de/sen/stadt/stadtdaten/geoinformation/landesvermessung/geotopographie-atkis/dgm-digitale-gelaendemodelle/).
 
+For current USGS imagery downloads, see [EarthExplorer](https://earthexplorer.usgs.gov/).
+
 ## Supplier credits and notices
 
 Source: INEGI, Directorio Estadístico Nacional de Unidades Económicas (DENUE) at https://batch.openaddresses.io/data on 2022-02-27
@@ -413,7 +415,7 @@ Additional information about Pictometry and how to purchase images can be found 
 
 ![SK Planet logo](media/data-suppliers/planet-logo.png)
 
-[SKPlanet.com](https://go.microsoft.com/fwlink/?LinkId=532663)
+[SKPlanet.com](https://www.skplanet.com/main)
 
 © 2015 SK Planet.
 
@@ -425,7 +427,7 @@ Additional information about Pictometry and how to purchase images can be found 
 
 ![Traffic.com logo](media/data-suppliers/traffic-logo.png)
 
-[Traffic.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148340??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+Traffic.com
 
 © 2010 Traffic.com, Inc. All rights reserved.
 
@@ -439,7 +441,7 @@ The Urban Area data is high-resolution 1 foot to 2 foot per pixel natural color 
 
 The DOQ data is high-resolution 1 meter per pixel grayscale imagery (black and white) that covers 96 percent of the conterminous United States (48 states not including Alaska and Hawaii).
 
-Both Urban Area and DOQ data-sets are available for printing and downloading at the [USGS Seamless Data Distribution System](https://g.live.com/0HE_TRACKSTAR_ENUS9/118023??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=) website.
+Both Urban Area and DOQ data-sets are available for printing and downloading at the USGS Seamless Data Distribution System website.
 
 ![ZENRIN logo](media/data-suppliers/zenrin-logo.png)
 
@@ -453,7 +455,7 @@ This map is based on the Digital Topographic Map 25000 published by Geospatial I
 
 ![DigitalGlobe logo](media/data-suppliers/digital-globe-logo.png)
 
-[http://www.digitalglobe.com/](https://g.live.com/0HE_TRACKSTAR_ENUS9/148633??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+`http://www.digitalglobe.com/`
 
 © 2010 DigitalGlobe.
 
@@ -481,7 +483,7 @@ Wolfram Alpha and Computational Knowledge Engine are trademarks of Wolfram Alpha
 
 ![Aerials Express logo](media/data-suppliers/aerials-express-logo.png)
 
-[http://www.aerials-express.com](https://g.live.com/0HE_TRACKSTAR_ENUS9/148886??WLXID=e450ae44-808a-49e7-9bf8-eb17f049095d&RID=0039d3f1ead&TID=1461182536713&lid=)
+`http://www.aerials-express.com`
 
 © 2010 Aerials Express. All rights reserved.
 
