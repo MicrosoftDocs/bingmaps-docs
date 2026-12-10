@@ -73,14 +73,14 @@ Bing Maps uses elevation and bathymetry data from the suppliers listed below. Da
 | United Kingdom, Atlantic Ocean, Porcupine Abyssal Plain | [British Oceanographic Data Centre](https://www.bodc.ac.uk/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Australia, Northern Territory, Roper River | [CSIRO (Australia)](https://www.csiro.au/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Spain, Mediterranean, Catalonia | [Instituto Cartográfico y Geológico de Cataluña](https://www.icgc.cat/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Brazil, City of Niterói | [SIGeo Niterói](https://www.sigeo.niteroi.rj.gov.br/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Brazil, City of Niterói | [SIGeo Niterói](https://www.sigeo.niteroi.rj.gov.br/). Prefeitura Municipal de Niterói. (2025). [Modelo Digital de Terreno para Niterói, 2019](https://doi.org/10.5281/zenodo.15608807) [Data set]. Zenodo. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Malaysia, Maliau Conservation Area and Danum Valley in Borneo | [The SAFE project](https://zenodo.org/communities/safe/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Italy, Regione Lazio | [Regione Lazio](https://www.regione.lazio.it/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Portugal | [Direção-Geral do Território](https://www.dgterritorio.gov.pt/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Japan, Kochi Prefecture | [Kochi Prefecture](https://www.pref.kochi.lg.jp/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Japan, Tochigi Prefecture | [Tochigi Prefecture](https://www.pref.tochigi.lg.jp/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Australia, Pacific | [PANGAEA](https://www.pangaea.de/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| USA, Alaska, Yukon Coast, Hershel Island | [PANGAEA](https://www.pangaea.de/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Australia, Pacific | [PANGAEA](https://www.pangaea.de/). Felden, J; Möller, L; Schindler, U; Huber, R; Schumacher, S; Koppe, R; Diepenbroek, M; Glöckner, FO (2023): [PANGAEA – Data Publisher for Earth & Environmental Science](https://doi.org/10.1038/s41597-023-02269-x). Scientific Data, 10(1), 347. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| USA, Alaska, Yukon Coast, Hershel Island | [PANGAEA](https://www.pangaea.de/). Felden, J; Möller, L; Schindler, U; Huber, R; Schumacher, S; Koppe, R; Diepenbroek, M; Glöckner, FO (2023): [PANGAEA – Data Publisher for Earth & Environmental Science](https://doi.org/10.1038/s41597-023-02269-x). Scientific Data, 10(1), 347. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Portugal, Madeira | [Regional Directorate for Spatial Planning, Portugal](https://www.madeira.gov.pt/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Luxembourg | [Administration du cadastre et de la topographie](https://act.gouvernement.lu/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Netherlands | [Rijkswaterstaat](https://www.rijkswaterstaat.nl/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
