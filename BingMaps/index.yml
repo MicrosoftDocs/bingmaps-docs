@@ -63,6 +63,10 @@ additionalContent:
           summary: Find out how to license Bing Maps.
           url: https://www.microsoft.com/maps/licensing/licensing.aspx
         # Card
+        - title: Bing and Microsoft News Data Suppliers
+          summary: Data supplier credits, source acknowledgments, and third-party notices.
+          url: /bingmaps/bing-data-suppliers
+        # Card
         - title: Bing Maps Blog
           summary: Stay up to date on Bing Maps.
           url: https://aka.ms/bingmapsblog
